@@ -51,7 +51,7 @@ dependencies {
 
     implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:2.3.0")
 
-    implementation("com.google.guava:guava:32.1.3-jre")
+    implementation("com.google.guava:guava:33.7.2-jre")
     testImplementation("io.kotest:kotest-runner-junit5-jvm:5.6.2")
 
     implementation("org.springframework.boot:spring-boot-starter-validation")
